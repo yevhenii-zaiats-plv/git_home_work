@@ -1,4 +1,4 @@
 void main()
 {
-    //dummy
+    printf("Hello, world!\n")
 }
