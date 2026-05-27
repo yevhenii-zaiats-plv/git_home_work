@@ -4,3 +4,8 @@ int mult()
 {
     //dummy
 }
+
+float div()
+{
+    //dummy
+}
