@@ -2,5 +2,6 @@
 #define MATH_LIB_H
 
 int add();
+int sub();
 
 #endif

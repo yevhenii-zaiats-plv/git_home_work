@@ -4,3 +4,8 @@ int add()
 {
     //dummy
 }
+
+int sub()
+{
+    //dummy
+}
