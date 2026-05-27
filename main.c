@@ -1,4 +1,4 @@
 void main()
 {
-    //dummy
+    printf("Peace out!\n")
 }
